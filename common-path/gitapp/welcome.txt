@@ -1,3 +1,4 @@
 Welcome to GIT chubb
 first day
-
+Learning Git Blob Tree and Commit
+second Commit
